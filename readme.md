@@ -1,0 +1,1 @@
+egyéni munka: Vitális Viktor
